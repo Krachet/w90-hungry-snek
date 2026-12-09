@@ -1,0 +1,92 @@
+{
+  "gridSize": {
+    "x": 10,
+    "y": 10
+  },
+  "componentData": {
+    "snakeGridPosition": {
+      "x": 7,
+      "y": 3
+    },
+    "goalGridPosition": {
+      "x": 0,
+      "y": 9
+    },
+    "groundsGridPositions": [
+      { "x": 7, "y": 0 }
+    ],
+    "appleGridInfos": [
+      {
+        "appleType": 0,
+        "gridPosition": {
+          "x": 6,
+          "y": 1
+        }
+      },
+      {
+        "appleType": 0,
+        "gridPosition": {
+          "x": 8,
+          "y": 1
+        }
+      },
+      {
+        "appleType": 0,
+        "gridPosition": {
+          "x": 9,
+          "y": 2
+        }
+      },
+      {
+        "appleType": 0,
+        "gridPosition": {
+          "x": 7,
+          "y": 4
+        }
+      },
+      {
+        "appleType": 0,
+        "gridPosition": {
+          "x": 5,
+          "y": 2
+        }
+      },
+      {
+        "appleType": 0,
+        "gridPosition": {
+          "x": 9,
+          "y": 4
+        }
+      },
+      {
+        "appleType": 0,
+        "gridPosition": {
+          "x": 5,
+          "y": 4
+        }
+      },
+      {
+        "appleType": 0,
+        "gridPosition": {
+          "x": 8,
+          "y": 3
+        }
+      },
+      {
+        "appleType": 0,
+        "gridPosition": {
+          "x": 6,
+          "y": 3
+        }
+      }
+    ],
+    "stoneGridPositions": [],
+    "sawGridPositions": [],
+    "spikeGridPositions": [],
+    "barrierGridInfos": [],
+    "teleportGateGridInfos": []
+  },
+  "hintData": {
+    "steps": [1, 8, 8, 2, 2, 2, 4, 4, 4, 1, 1, 1, 1, 4, 1, 1, 1, 1, 4, 4, 4, 4, 4]
+  }
+}
